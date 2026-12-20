@@ -50,5 +50,5 @@ The project is designed using fundamental digital electronics concepts such as f
 
 ## Author
 
-Amey Chauhan
+Shivam Yadav
 
